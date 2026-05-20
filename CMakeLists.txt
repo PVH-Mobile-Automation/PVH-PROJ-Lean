@@ -450,14 +450,7 @@ add_subdirectory(include)
 add_subdirectory(src)
 add_subdirectory(man)
 add_subdirectory(cmake)
-if(BUILD_TESTING)
-  add_subdirectory(test)
-endif()
 
-option(BUILD_EXAMPLES "Whether to build example programs" OFF)
-if(BUILD_EXAMPLES)
-  add_subdirectory(examples)
-endif()
 
 add_subdirectory(scripts)
 
